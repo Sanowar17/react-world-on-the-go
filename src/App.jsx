@@ -1,5 +1,5 @@
 import './App.css'
-import Countries from './components/countries/countries';
+import Countries from './components/Countries/Countries'; 
 
 function App() {
 
